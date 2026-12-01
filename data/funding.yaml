@@ -86,3 +86,12 @@ funding:
     end_date: '2030'
     total_costs: 649215
     status: 'declined'
+  - title: 'Elucidating Molecular and Cellular Aspects of Dysregulated Ribosome Biogenesis in pancreatic cancer'
+    institution: 'South Dakota State University'
+    funder: 'American Cancer Society'
+    role: 'Co-investigator (PI: Bilal Hafeez)'
+    application_date: '2026-12'
+    start_date: '2027'
+    end_date: '2030'
+    total_direct_costs: 680000
+    status: 'pending'
